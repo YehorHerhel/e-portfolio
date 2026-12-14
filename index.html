@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Академічне e-portfolio | Гергель Єгор</title>
+    <style>
+        :root {
+            --bg-main: #0f172a;
+            --bg-card: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0284c7;
+            --border: #334155;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+        header {
+            background-color: rgba(15, 23, 42, 0.95);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 1rem 0;
+        }
+        nav {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .logo { font-weight: 700; font-size: 1.1rem; color: var(--accent); text-decoration: none; }
+        .nav-links { display: flex; gap: 20px; flex-wrap: wrap; }
+        .nav-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--accent); }
+        main { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+        section {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+        h1 { font-size: 2rem; margin-bottom: 8px; }
+        h2 {
+            font-size: 1.4rem;
+            color: var(--accent);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h3 { font-size: 1.1rem; margin: 15px 0 8px; color: #e2e8f0; }
+        p { margin-bottom: 12px; }
+        .subtitle { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 20px; }
+        .badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #0f172a;
+            font-weight: 600;
+            padding: 10px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .btn:hover { background-color: var(--accent-hover); color: #fff; }
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--accent);
+            color: var(--accent);
+        }
+        .btn-outline:hover { background-color: var(--accent); color: #0f172a; }
+        ul { margin-left: 20px; margin-bottom: 15px; }
+        li { margin-bottom: 10px; }
+        .tag {
+            display: inline-block;
+            background: #334155;
+            color: #e2e8f0;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 4px 4px 4px 0;
+        }
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .card-item {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#about" class="logo">e-Portfolio | Гергель Є.А.</a>
+        <div class="nav-links">
+            <a href="#about">Про мене</a>
+            <a href="#research">Дослідження</a>
+            <a href="#publications">Публікації</a>
+            <a href="#certificates">Сертифікати</a>
+            <a href="#cv">CV та профілі</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <!-- 1. ПЕРСОНАЛЬНА СТОРІНКА -->
+    <section id="about">
+        <h1>Гергель Єгор</h1>
+        <p class="subtitle">Гергель Єгор • Здобувач другого (магістерського) рівня вищої освіти</p>
+        <p>
+            <strong>Університет:</strong> Центральноукраїнський державний університет імені Володимира Винниченка<br>
+            <strong>Факультет:</strong> Факультет інформаційних технологій, математики та природничих наук<br>
+            <strong>Кафедра:</strong> Кафедра інформаційних та цифрових технологій<br>
+            <strong>Спеціальність / ОПП:</strong> A5 Професійна освіта (A5.39 Цифрові технології)
+        </p>
+        <p>
+            Магістрант спеціальності «Професійна освіта (Цифрові технології)». Сфера наукових інтересів охоплює методику професійної підготовки, інтеграцію цифрових технологій та систем автоматизованого проєктування в освітній процес, проєктування електронних навігаційних систем.
+        </p>
+        <div>
+            <span class="tag">Професійна освіта</span>
+            <span class="tag">Цифрові технології</span>
+            <span class="tag">Електронні навігаційні системи</span>
+            <span class="tag">Освітні технології</span>
+            <span class="tag">Методика навчання</span>
+        </div>
+        <div class="badges">
+            <a href="https://orcid.org/0009-0006-0396-7040" target="_blank" class="btn">ORCID iD</a>
+            <a href="https://scholar.google.com/citations?hl=uk&authuser=5&user=6t4Ap2UAAAAJ" target="_blank" class="btn btn-outline">Google Scholar</a>
+            <a href="[ПОСИЛАННЯ_НА_PDF_CV]" target="_blank" class="btn btn-outline">Завантажити CV (PDF)</a>
+        </div>
+    </section>
+
+    <!-- 2. НАУКОВО-ДОСЛІДНА ДІЯЛЬНІСТЬ -->
+    <section id="research">
+        <h2>Науково-дослідна діяльність</h2>
+        <h3>Тема магістерської кваліфікаційної роботи</h3>
+        <p><strong>«Методика формування практичних умінь з проєктування електронних навігаційних систем у закладах професійної освіти»</strong></p>
+        
+        <div class="grid-2">
+            <div class="card-item">
+                <h3>Об’єкт дослідження</h3>
+                <p>Процес професійної підготовки майбутніх фахівців технічного профілю у закладах професійної освіти.</p>
+            </div>
+            <div class="card-item">
+                <h3>Предмет дослідження</h3>
+                <p>Методика формування практичних умінь з проєктування електронних навігаційних систем із використанням сучасних цифрових технологій.</p>
+            </div>
+        </div>
+
+        <h3>Основні проєкти та напрацювання</h3>
+        <ul>
+            <li><strong>Нормативно-методичний паспорт дослідження (2026):</strong> розроблення методологічного апарату, карти нормативних вимог, стратегії наукового пошуку, етичних процедур та плану педагогічного експерименту.</li>
+            <li><strong>Проєктування навігаційного модуля БПЛА (2026):</strong> розроблення апаратно-програмного прототипу електронної системи навігації безпілотних літальних апаратів у межах курсового проєктування.</li>
+        </ul>
+    </section>
+
+    <!-- 3. ПУБЛІКАЦІЇ ТА АПРОБАЦІЯ -->
+    <section id="publications">
+        <h2>Публікації та апробація результатів</h2>
+        <ul>
+            <li>
+                Гергель Є.А., Соменко Д.В., Трифонова О.М., Садовий М.І. МЕТОДИКА ФОРМУВАННЯ ПРАКТИЧНИХ УМІНЬ ІЗ ПРОЄКТУВАННЯ ЕЛЕКТРОННИХ НАВІГАЦІЙНИХ СИСТЕМ У ЗАКЛАДАХ ПРОФЕСІЙНОЇ ОСВІТИ <em>Проблеми та інновації в математичній, цифровій, природничій і професійній освіті</em> : матеріали XXII Міжнар. наук.-практ. інтернет-конф. 29 жовтня 2026 р. Кропивницький : ЦДУ ім. В. Винниченка, 2026. С. [294–295].
+                <a href="https://www.ldftpo.kr.ua/wp-content/uploads/2026/11/Konf-X%D0%A5I%D0%86-Zbirn.pdf" target="_blank" style="color: var(--accent);">[Переглянути збірник]</a>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 4. СЕРТИФІКАТИ ТА НЕФОРМАЛЬНА ОСВІТА -->
+    <section id="certificates">
+        <h2>Сертифікати, конференції та неформальна освіта</h2>
+        <ul>
+            <li>
+                <strong>Онлайн-курс «Від початківця до експерта в ШІ» (6 модулів)</strong> — освітня платформа Prometheus у партнерстві з Netpeak Group (за підтримки МОН України та Мінцифри), 2026 р. Сертифікат № 5eb270c5a3394e27b0ffd0b7056695c6.
+                <a href="https://certs.prometheus.org.ua/cert/5eb270c5a3394e27b0ffd0b7056695c6" target="_blank" style="color: var(--accent);">[Перевірити сертифікат]</a>
+            </li>
+            <li>
+                <strong>Міжнародна науково-практична конференція «Технології відкритого навчального середовища» (OEET-2026)</strong> — Організатор: Інститут цифровізації освіти НАПН України (м. Київ, 13 жовтня 2026 р.). Форма участі: дистанційна (слухач пленарного засідання). 
+            </li>
+            <li>
+                <strong>ХХІІ Міжнародна науково-практична інтернет-конференція «Проблеми та інновації в математичній, цифровій, природничій і професійній освіті»</strong> — Організатор: Центральноукраїнський державний університет імені Володимира Винниченка м. Кропивницький, 03–29 жовтня 2026 р. Форма участі: дистанційна (публікація тез доповідей).
+            </li>
+        </ul>
+    </section>
+
+    <!-- 5. АКАДЕМІЧНЕ CV ТА ЦИФРОВА ІДЕНТИЧНІСТЬ -->
+    <section id="cv">
+        <h2>Академічне CV та наукові профілі</h2>
+        <p>Повна версія академічного резюме (CV) доступна для перегляду та завантаження у форматі PDF. Усі дані синхронізовано з міжнародними системами ідентифікації дослідника.</p>
+        <div class="badges">
+            <a href="[ПОСИЛАННЯ_НА_PDF_CV]" target="_blank" class="btn">Відкрити CV (PDF)</a>
+            <a href="https://orcid.org/0009-0006-0396-7040" target="_blank" class="btn btn-outline">Профіль ORCID</a>
+            <a href="https://scholar.google.com/citations?hl=uk&authuser=5&user=6t4Ap2UAAAAJ" target="_blank" class="btn btn-outline">Профіль Google Scholar</a>
+        </div>
+        <p style="margin-top: 15px; color: var(--text-muted);">
+            <strong>Контактний e-mail:</strong> 13500200@cuspu.edu.ua • м. Кропивницький, Україна
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Гергель Єгор. Академічне e-portfolio створено в межах вивчення дисципліни «Методологія та академічна доброчесність наукових досліджень у професійній освіті» (ЦДУ ім. В. Винниченка) з дотриманням принципів цифрової етики та захисту персональних даних.</p>
+</footer>
+
+</body>
+</html>
